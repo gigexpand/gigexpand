@@ -7,7 +7,7 @@ stops the bundled storage engine; it has no accounts, dashboard, mount or tray i
 
 | Tool | Version | Notes |
 |---|---|---|
-| Rust | stable, ≥ 1.92 (`rust-version` in `src-tauri/Cargo.toml`) | Windows: MSVC toolchain (`x86_64-pc-windows-msvc`) and the "Desktop development with C++" build tools |
+| Rust | stable, ≥ 1.92 (`rust-version` in `src-tauri/Cargo.toml`); CI pins the exact version in `.github/workflows/ci.yml`, so run clippy with that version before pushing | Windows: MSVC toolchain (`x86_64-pc-windows-msvc`) and the "Desktop development with C++" build tools |
 | Node.js + npm | Node 22 LTS, npm 10 | `npm ci` installs the Tauri CLI locally (`npx tauri …`) |
 | Go | 1.27.5 (see `engine/VERSION`, `engine/go.mod`) | Only needed to build the engine |
 | WebView2 runtime | – | Pre-installed on Windows 11 |
@@ -194,10 +194,8 @@ opens the folder in the file manager.
 - Tauri needs a reverse-domain identifier; it also names the data folders above and is hard to
   change after release (users' settings would be "lost").
 - The project has no domain of its own. `io.github.<name>` is the common convention for projects
-  hosted on GitHub (it corresponds to the `<name>.github.io` Pages site). It assumes a GitHub
-  organisation or user called `gigexpand`; if the publisher's account differs
-  (`<publisher>`), decide **before the first public release** whether to switch to
-  `io.github.<publisher>.gigexpand` or a purchased domain.
+  hosted on GitHub (it corresponds to the `<name>.github.io` Pages site). It matches the GitHub
+  organisation `gigexpand`.
 - The suffix is `.desktop` rather than `.app` because Tauri warns that identifiers ending in
   `.app` clash with the macOS application bundle extension, and macOS is a planned expansion.
 - The Microsoft Store package identity is assigned separately by Partner Center.

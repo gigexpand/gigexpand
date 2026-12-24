@@ -218,12 +218,12 @@ impl Supervisor {
     }
 
     /// Waits until the state satisfies `pred`, or the timeout elapses
-    /// (then returns the last status as the error).
+    /// (then returns the last status as the error, boxed because it is large).
     pub async fn wait_for(
         &self,
         pred: impl Fn(&EngineStatus) -> bool,
         within: Duration,
-    ) -> Result<EngineStatus, EngineStatus> {
+    ) -> Result<EngineStatus, Box<EngineStatus>> {
         let mut rx = self.status.clone();
         let res = timeout(within, async {
             loop {
@@ -238,7 +238,7 @@ impl Supervisor {
         .await;
         match res {
             Ok(true) => Ok(self.status()),
-            _ => Err(self.status()),
+            _ => Err(Box::new(self.status())),
         }
     }
 }

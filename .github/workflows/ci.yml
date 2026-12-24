@@ -17,6 +17,8 @@ concurrency:
 env:
   CARGO_TERM_COLOR: always
   NODE_VERSION: "22"
+  # Pinned: clippy runs with -D warnings, so a new stable release could otherwise fail CI with no code change.
+  RUST_VERSION: "1.100.0"
 
 jobs:
   # (a) Build the trimmed rclone engine as a Tauri sidecar for each platform.
@@ -112,8 +114,9 @@ jobs:
       - name: UI tests (Vitest)
         run: npm test
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: ${{ env.RUST_VERSION }}
           components: clippy, rustfmt
 
       - uses: Swatinem/rust-cache@v2
@@ -157,7 +160,9 @@ jobs:
       - name: Install npm dependencies
         run: npm ci
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: ${{ env.RUST_VERSION }}
 
       - uses: Swatinem/rust-cache@v2
         with:
