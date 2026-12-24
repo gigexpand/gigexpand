@@ -64,7 +64,7 @@ Behind the scenes, GigExpand decides which account each file goes to:
 ### 3.2 From GitHub Releases
 
 1. Go to the project's **Releases** page on GitHub and download the latest installer.
-2. Run the installer. If Windows SmartScreen shows a warning, check that the publisher is **[Publisher name]** before continuing.
+2. Run the installer. If Windows SmartScreen shows a warning, check that the publisher is **Ajay Bharat Uniyal** before continuing.
 
 ### 3.3 The WinFsp driver
 
@@ -320,7 +320,7 @@ Yes. Dropbox, Box, pCloud, MEGA and others are planned after v1.0.
 
 - Check **Troubleshooting** (Section 13) first.
 - Report problems or ideas on the project's **GitHub Issues** page.
-- Contact the publisher: **[support email]**.
+- Contact the publisher: **getgigexpand@gmail.com**.
 - During the beta, use **Help → Send feedback** in the app.
 
 ## Glossary

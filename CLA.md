@@ -3,12 +3,11 @@
 > **DRAFT – to be reviewed by the product owner before use.**
 > This text is a working draft prepared for the project (plan decision D-08). It has not been
 > reviewed by a lawyer and must not be used with CLA Assistant until it has been approved.
-> Placeholders: `[Publisher name]`, `[support email]`, `<publisher>`.
 
 Version: 0.1 (draft)
 
 Thank you for your interest in contributing to GigExpand (the "Project"), published by
-**[Publisher name]** (the "Maintainer") at `github.com/<publisher>/gigexpand`.
+**Ajay Bharat Uniyal** (the "Maintainer") at `github.com/gigexpand/gigexpand`.
 
 This agreement clarifies the rights you grant in your Contributions. It is for your protection
 as a contributor as well as for the Project. You keep the copyright in your Contributions.
@@ -73,7 +72,7 @@ Contribution.
 ## 7. Acceptance
 
 You accept this agreement by signing it through CLA Assistant when You open Your first pull
-request, or by another written confirmation to **[support email]**. It applies to all Your
+request, or by another written confirmation to **getgigexpand@gmail.com**. It applies to all Your
 past and future Contributions to the Project.
 
 ---

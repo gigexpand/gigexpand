@@ -2,9 +2,9 @@
 name = "gigexpand"
 version = "0.1.0"
 description = "GigExpand – combine free cloud storage into one drive"
-authors = ["[Publisher name]"]
+authors = ["Ajay Bharat Uniyal"]
 license = "GPL-3.0-or-later"
-repository = "https://github.com/<publisher>/gigexpand"
+repository = "https://github.com/gigexpand/gigexpand"
 edition = "2021"
 rust-version = "1.92"
 publish = false

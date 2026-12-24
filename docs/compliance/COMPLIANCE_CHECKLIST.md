@@ -190,7 +190,7 @@ The checklist is complete when every item is **Verified**, **Changed** (with the
 | Plan updates required | Product name changed to GigExpand (Plan v3.0, OD-10). No other changes reported |
 | Costs approved | Zero-budget plan unchanged (no costs reported) |
 | Overall result | ☐ Pass – proceed with P0-I2  ☒ Pass with changes (new product name)  ☐ Blocked – escalate to M0 · declared by the product owner on 24 Dec 2026 |
-| Product owner (name) | [Publisher name] |
+| Product owner (name) | Ajay Bharat Uniyal |
 | Signature and date | Confirmed in writing (project conversation), 24 Dec 2026 – signature to be added |
 
 ## Revision history

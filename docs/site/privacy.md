@@ -2,13 +2,13 @@
 
 > [!WARNING]
 > **Draft v0.3: not yet in force**
-> This is a working draft, prepared at the planning stage. It is not legal advice. Before publication it must be: (1) reviewed in P0-I1, ideally by a legal adviser familiar with your country's data-protection law; (2) updated with the publisher details (**[Publisher name]**, **[support email]**) and the effective date; (3) checked against the final app behaviour. Text in square brackets is a placeholder.
+> This is a working draft, prepared at the planning stage. It is not legal advice. Before publication it must be: (1) reviewed in P0-I1, ideally by a legal adviser familiar with your country's data-protection law; (2) updated with the effective date; (3) checked against the final app behaviour.
 
 ## Privacy Policy
 
 **Effective date:** [date of publication] · **Version:** 0.3 (draft) · **Applies to:** the GigExpand desktop app for Windows and its website
 
-GigExpand ("the app") is a free, open-source Windows app that combines storage from your cloud accounts, such as Google Drive and Microsoft OneDrive, into one drive on your PC. It is published by **[Publisher name]**, an individual developer ("we", "us").
+GigExpand ("the app") is a free, open-source Windows app that combines storage from your cloud accounts, such as Google Drive and Microsoft OneDrive, into one drive on your PC. It is published by **Ajay Bharat Uniyal**, an individual developer ("we", "us").
 
 ### Summary
 
@@ -20,7 +20,7 @@ GigExpand ("the app") is a free, open-source Windows app that combines storage f
 
 ## 1. Who is responsible
 
-The app and this policy are provided by **[Publisher name]** (individual publisher). Contact: **[support email]**.
+The app and this policy are provided by **Ajay Bharat Uniyal** (individual publisher). Contact: **getgigexpand@gmail.com**.
 
 Because the app processes your data on your own device, and we never receive it, we do not act as the controller of your cloud files or account data when you use the app. We are responsible for the limited data described in Section 6 (support emails and optional crash reports) and for the design of the app.
 
@@ -71,7 +71,7 @@ We do not share or sell your data. The app does communicate with these services:
 
 ## 6. Data we may receive
 
-- **Support requests.** If you email **[support email]** or open a GitHub issue, we receive what you send (for example your email address, message and any attachments). We use it only to answer you, and we delete support emails [within 12 months] after the request is resolved. GitHub issues are public, so please don't post personal data there.
+- **Support requests.** If you email **getgigexpand@gmail.com** or open a GitHub issue, we receive what you send (for example your email address, message and any attachments). We use it only to answer you, and we delete support emails [within 12 months] after the request is resolved. GitHub issues are public, so please don't post personal data there.
 - **Crash reports (opt-in only).** If you turn on crash reporting, the app sends technical details when it crashes: app version, Windows version, and error and stack information. **It doesn't send file contents, file names or account details.** [Crash-reporting service to be decided; named here before the feature is released.] You can turn it off at any time in Settings.
 
 ## 7. Security
@@ -83,7 +83,7 @@ Tokens are encrypted on your PC. All communication with cloud providers uses enc
 - **Disconnect an account:** in the app, choose **Accounts → Remove**. You can also revoke access in your Google Account (**Security → Your connections to third-party apps & services**) or your Microsoft account (**Privacy → Apps and services**).
 - **Delete local data:** clear the cache in Settings, or uninstall the app. Uninstalling removes the app's settings, tokens, logs and cache.
 - **Your files remain yours:** removing the app doesn't delete files from your cloud accounts.
-- **Data-protection rights:** depending on where you live (for example under the GDPR or UK GDPR), you may have rights to access, correct, delete or object to the processing of personal data we hold about you. That is normally limited to support emails and optional crash reports. To exercise them, contact **[support email]**. You may also complain to your local data-protection authority.
+- **Data-protection rights:** depending on where you live (for example under the GDPR or UK GDPR), you may have rights to access, correct, delete or object to the processing of personal data we hold about you. That is normally limited to support emails and optional crash reports. To exercise them, contact **getgigexpand@gmail.com**. You may also complain to your local data-protection authority.
 
 ## 9. Children
 
@@ -95,7 +95,7 @@ If we change how the app handles data, we will update this policy, change the ef
 
 ## 11. Contact
 
-**[Publisher name]** · **[support email]** · Project page: `github.com/<publisher>/gigexpand`
+**Ajay Bharat Uniyal** · **getgigexpand@gmail.com** · Project page: `github.com/gigexpand/gigexpand`
 
 ## Revision history
 

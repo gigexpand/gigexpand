@@ -4,7 +4,7 @@
 
 Please **do not** report security problems in public GitHub issues, discussions or pull requests.
 
-Report them privately by e-mail to **[support email]** with:
+Report them privately by e-mail to **getgigexpand@gmail.com** with:
 
 - a description of the problem and its impact,
 - the GigExpand version and Windows version,
@@ -15,7 +15,7 @@ You will get an acknowledgement within 7 days. We will keep you informed while t
 investigated and fixed, and credit you in the release notes unless you ask us not to.
 Please give us a reasonable time to release a fix before disclosing the problem publicly.
 
-If GitHub private vulnerability reporting is enabled for `github.com/<publisher>/gigexpand`,
+If GitHub private vulnerability reporting is enabled for `github.com/gigexpand/gigexpand`,
 you may use it instead of e-mail.
 
 ## Supported versions

@@ -4,8 +4,6 @@ GigExpand is licensed under the GNU General Public License v3.0 or later (see `L
 It includes or depends on the third-party components below. Each remains under its own licence;
 all of them are compatible with GPL-3.0-or-later.
 
-Placeholders: `[Publisher name]`.
-
 ## Components shipped in the installer
 
 | Component | Version | Licence | How it is used |

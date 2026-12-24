@@ -94,7 +94,7 @@ Toolchain confirmed in Iteration P1-I1:
 Build and run (details in `docs/dev/DEVELOPMENT.md`):
 
 ```
-git clone https://github.com/<publisher>/gigexpand.git
+git clone https://github.com/gigexpand/gigexpand.git
 cd gigexpand
 engine/build-engine.sh                      # build the storage engine (Windows: pwsh engine/build-engine.ps1)
 npm ci
@@ -176,7 +176,7 @@ GigExpand is an independent project. It is **not affiliated with, endorsed by or
 
 ## Contact
 
-Publisher: **[Publisher name]** (individual) · Support: **[support email]** · Project: `github.com/<publisher>/gigexpand`
+Publisher: **Ajay Bharat Uniyal** (individual) · Support: **getgigexpand@gmail.com** · Project: `github.com/gigexpand/gigexpand`
 
 ## Revision history
 

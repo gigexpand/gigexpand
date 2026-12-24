@@ -28,14 +28,14 @@
   "bundle": {
     "active": true,
     "targets": ["nsis", "msi", "deb"],
-    "publisher": "[Publisher name]",
-    "copyright": "Copyright (C) 2026 [Publisher name]. Licensed under GPL-3.0-or-later.",
+    "publisher": "Ajay Bharat Uniyal",
+    "copyright": "Copyright (C) 2026 Ajay Bharat Uniyal. Licensed under GPL-3.0-or-later.",
     "category": "Utility",
     "shortDescription": "Combine free cloud storage into one drive",
     "longDescription": "GigExpand joins the free storage in your cloud accounts into one drive. It bundles the rclone storage engine.",
     "license": "GPL-3.0-or-later",
     "licenseFile": "../LICENSE",
-    "homepage": "https://github.com/<publisher>/gigexpand",
+    "homepage": "https://github.com/gigexpand/gigexpand",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
